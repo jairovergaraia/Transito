@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ViaClara" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/pri</item>
+        <item name="android:statusBarColor">@color/pri</item>
+        <item name="android:navigationBarColor">@color/pri</item>
+        <item name="android:colorAccent">#FFCC00</item>
+    </style>
+</resources>
